@@ -1,0 +1,14 @@
+{
+  "name": "cc-skill-context-injector",
+  "description": "Marketplace for cc-skill-context-injector, a Claude Code plugin that appends your own instructions to a skill when it is invoked.",
+  "owner": {
+    "name": "f-kana"
+  },
+  "plugins": [
+    {
+      "name": "cc-skill-context-injector",
+      "source": "./",
+      "description": "Inject extra per-skill context when a skill is invoked, without editing its SKILL.md."
+    }
+  ]
+}

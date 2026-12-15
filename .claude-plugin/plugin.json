@@ -1,0 +1,13 @@
+{
+  "name": "cc-skill-context-injector",
+  "version": "0.1.0",
+  "description": "Inject extra per-skill context when a skill is invoked, without editing its SKILL.md.",
+  "author": {
+    "name": "f-kana",
+    "url": "https://github.com/f-kana"
+  },
+  "homepage": "https://github.com/f-kana/cc-skill-context-injector",
+  "repository": "https://github.com/f-kana/cc-skill-context-injector",
+  "license": "MIT",
+  "keywords": ["skills", "hooks", "context", "customization"]
+}

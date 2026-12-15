@@ -1,0 +1,110 @@
+###################################################################################################
+# This .gitignore consists of followings;
+# - Project specific ignoring files
+# - Reference .gitignore files
+#   - macOS: https://raw.githubusercontent.com/github/gitignore/main/Global/macOS.gitignore
+#   - Claude Code: https://code.claude.com/docs/en/settings (documentation-based)
+#
+# Assumptions:
+# - Language: Bash, JSON (no build step, no package manager)
+# - Framework: Claude Code plugin
+# - IDE: not specified (no IDE template included)
+# - OS: macOS (the only supported OS for now)
+#
+# Policy:
+# - Keep reference template blocks as close to upstream as possible.
+# - Put project-specific additions in the "Project specific ignoring files" block.
+# - Do not mix project-specific rules into upstream-derived blocks unless necessary.
+###################################################################################################
+
+
+###################################################################################################
+## Project specific ignoring files
+###################################################################################################
+
+# Personal skill contexts used while developing or testing this repository as a plugin.
+# Shareable samples live in examples/.claude/cc-skill-context-injector/context/ and stay tracked.
+.claude/cc-skill-context-injector/context/*
+
+# Claude Code runtime state
+.claude/worktrees/
+
+# Scratch space
+tmp/
+
+
+###################################################################################################
+## macOS
+## Source: https://raw.githubusercontent.com/github/gitignore/main/Global/macOS.gitignore
+###################################################################################################
+
+# General
+.DS_Store
+.localized
+__MACOSX/
+.AppleDouble
+.LSOverride
+Icon[]
+
+# Resource forks
+._*
+
+# Files and directories that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.PKInstallSandboxManager
+.PKInstallSandboxManager-SystemSoftware
+.hotfiles.btree
+.vol
+.file
+.disk_label*
+lost+found
+.HFS+ Private Directory Data[]
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Mac OS 6 to 9
+Desktop DB
+Desktop DF
+TheFindByContentFolder
+TheVolumeSettingsFolder
+.FBCIndex
+.FBCSemaphoreFile
+.FBCLockFolder
+
+# Quota system
+.quota.group
+.quota.user
+.quota.ops.group
+.quota.ops.user
+
+# TimeMachine
+Backups.backupdb
+.MobileBackups
+.MobileBackups.trash
+MobileBackups.trash
+tmbootpicker.efi
+
+
+###################################################################################################
+## Claude Code
+## Source: https://code.claude.com/docs/en/settings
+## Note: Based on official documentation, not a raw template file.
+###################################################################################################
+
+# Local settings (personal project overrides, not shared with team)
+.claude/settings.local.json
+
+# Local memory (personal project notes, not shared with team)
+CLAUDE.local.md
